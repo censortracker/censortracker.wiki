@@ -16,10 +16,6 @@ We want to make it clear that we do not collect any user data. While Censor Trac
 
 We do not track or collect any usage data from Censor Tracker. We believe in minimal data usage and strive to ensure that your browsing activities remain private and secure.
 
-## Data Security
-
-Despite not collecting any data, we prioritize the security of your information. Any data that passes through our extension is handled securely, and we employ industry-standard security measures to protect against unauthorized access or disclosure.
-
 ## Changes to this Privacy Policy
 
 We reserve the right to update or modify this Privacy Policy at any time. Any changes will be effective immediately upon posting the revised policy on this page. We encourage you to review this Privacy Policy periodically for any updates.
