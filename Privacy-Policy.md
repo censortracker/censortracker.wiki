@@ -2,12 +2,15 @@
 
 - We do not collect and store any user data.
 
+## Data We Use Server-side
+
+- We use a client's IP address to identify their country so that we can offer a database of banned sites in that country, but we do not store the IP address. 
+
 ## Data We Use Client-side
 
 - The extension knows which sites you visit (including domain name and IP address).
 - Clients are not identified and imprinted, so there is no correlation between requested sites and user ID.
 - Some visited hostnames are sent to the proxy, but are never stored on the server.
-- We use a client's IP address to identify their country so that we can offer a database of banned sites in that country, but we do not store the IP address. 
 
 ## How Data Is Transmitted
 
