@@ -1,6 +1,6 @@
 ## Data We Use Server-side
 
-- We use a client's IP address to identify their country so that we can offer a database of banned sites in that country, but we do not store the IP address. 
+- We use a client's IP address to identify their country so that we can offer a database of banned sites in that country, but we do not store the IP address, region or any other user information.
 
 ## Data We Use Client-side
 
