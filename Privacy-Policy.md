@@ -6,6 +6,12 @@ This Privacy Policy explains how we handle your information.
 
 We want to make it clear that we do not collect any user data. While Censor Tracker utilizes your IP address to detect your country, we do not collect, store, or log this information. Your IP address is used solely for the purpose of determining your country in order to offer you relevant information about banned websites in your region.
 
+## Data We Use Client-side
+
+- The extension knows which sites you visit (including domain name and IP address).
+- Clients are not identified and imprinted, so there is no correlation between requested sites and user ID.
+- Some visited hostnames are sent to the proxy, but are never stored on the server.
+
 ## Usage Data
 
 We do not track or collect any usage data from Censor Tracker. We believe in minimal data usage and strive to ensure that your browsing activities remain private and secure.
