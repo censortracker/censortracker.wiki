@@ -33,5 +33,3 @@ If you have any questions or concerns about our Privacy Policy or the handling o
 By using Censor Tracker, you acknowledge that you have read and understood this Privacy Policy, and you agree that we do not collect any data from you. If you do not agree with this policy, please refrain from using the extension.
 
 Last updated: 10.04.2024
-
-Thank you for choosing Censor Tracker.
