@@ -11,7 +11,7 @@
 
 ## How Data Is Transmitted
 
-Part of your traffic is proxied via our servers via HTTPS and HTTP protocol. Proxying via HTTPS is not the same as visiting sites via HTTPS. Data of sites you visit via http may be visible to your ISP and on our proxy servers. Data of sites you visit via HTTPS is mostly encrypted and can't bee seen by your Internet provider or our servers.
+Part of your traffic is proxied via our servers via HTTPS. Proxying via HTTPS is not the same as visiting sites via HTTPS. Data of sites you visit via http may be visible to your ISP and on our proxy servers. Data of sites you visit via HTTPS is mostly encrypted and can't bee seen by your Internet provider or our servers.
 
 ## Anonymity
 
