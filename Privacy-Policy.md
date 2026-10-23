@@ -1,30 +1,29 @@
-At Censor Tracker, we prioritize the privacy and security of our users. Our Chrome extension, Censor Tracker, is designed to bypass censorship via secure HTTPS proxy while respecting your privacy. 
+# Censor Tracker Privacy Policy
 
-This Privacy Policy explains how we handle your information.
+Censor Tracker does not collect your browser history and does not send data about the sites that you open or that failed to open. The extension has no analytics, trackers or user IDs. Network functions work only after you give consent. If you withdraw it, requests stop and the proxy is turned off.
 
-## No Data Collection
+## What is sent and where
 
-We want to make it clear that we do not collect any personal data (personal identifiable information).
+- Your traffic goes through the selected proxy: built-in, your own or from a subscription. The proxy sees your IP and site addresses. HTTPS connections stay encrypted, but the proxy sees unencrypted HTTP traffic in full. The proxy login and password go only to that proxy.
+- Service requests to Censor Tracker servers are necessary to identify your country and download block registries, proxy lists and settings. The servers see your IP and country code. Some registries and the mirror list are downloaded from GitHub, which also sees your IP. Mirrors can add other service addresses. To check that the built-in proxy is available, the extension pings it directly from your IP.
+- Proxy checks use third-party services: ipify, myip.com, ipwho.is, country.is and Cloudflare DNS. They see the proxy address and the IP that traffic exits from.
+- External lists (Antizapret, anticensority), and registries and subscriptions that you added, are downloaded from their sources. The sources see your IP. Enabled subscriptions update in the background.
 
-## Data We Use Client-side
+Site availability is checked only on your device: the full registry is downloaded, and no domain data is sent anywhere.
 
-- The extension knows which sites you visit (including domain name and IP address). While Censor Tracker utilizes your IP address to detect your country, we do not collect, store, or log this information. Your IP address is used solely for the purpose of determining your country in order to offer you relevant information about banned websites in your region.
-- Some visited hostnames (namely those blocked in your region) are sent to the proxy server, but are never stored there.
+## Where to verify
 
-## Usage Data
-
-We do not track or collect any usage data from Censor Tracker. Clients are not identified and imprinted, so there is no correlation between requested sites and a user. We believe in minimal data usage and strive to ensure that your browsing activities remain private and secure.
+The extension source code is open: https://github.com/censortracker/censortracker
 
 ## Changes to this Privacy Policy
 
-We reserve the right to update or modify this Privacy Policy at any time. Any changes will be effective immediately upon posting the revised policy on this page. We encourage you to review this Privacy Policy periodically for any updates.
-
+We can update this Privacy Policy. Changes take effect when the updated policy is published on this page.
 
 ## Contact Us
 
-If you have any questions or concerns about our Privacy Policy or the handling of your information, please contact us at admin@censortracker.org
+If you have questions about this Privacy Policy, contact us:
 
+- Telegram: [@censortracker_support_bot](https://t.me/censortracker_support_bot)
+- Email: support@censortracker.org
 
-By using Censor Tracker, you acknowledge that you have read and understood this Privacy Policy, and you agree that we do not collect any data from you. If you do not agree with this policy, please refrain from using the extension.
-
-Last updated: 10.04.2024
+Last updated: 23.10.2026
